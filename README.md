@@ -214,3 +214,6 @@ speakerProgressAt(index)
 | `[limits]` | `maxAudioFileSizeMB` | `8` | max 128 |
 | `[limits]` | `maxVolume` | `1.0` | max 16 |
 | `[limits]` | `maxChannels` | `8` | max 32 |
+
+## License
+Licensed under the Source-Available License v1.0, see [LICENSE.md](LICENSE.md). Releases published before 19 December 2026 remain under the Mozilla Public License 2.0.
